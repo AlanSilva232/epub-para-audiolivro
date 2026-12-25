@@ -1,0 +1,9 @@
+# Livros e audiolivros gerados (arquivos grandes / direitos autorais)
+livros/
+output/
+
+# Cache Python e temporários
+__pycache__/
+*.py[cod]
+*.tmp
+.mp3_cache/
